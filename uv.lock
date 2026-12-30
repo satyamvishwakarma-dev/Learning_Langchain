@@ -852,6 +852,19 @@ wheels = [
 ]
 
 [[package]]
+name = "langchain-nimble"
+version = "4.0.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "langchain-core" },
+    { name = "nimble-python" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/42/95/d74bfb737a861f77c02a72d48c23a3062556d9b27505a84daec6755beb64/langchain_nimble-4.0.0.tar.gz", hash = "sha256:f2194e6299ad74d276da76f77ab2e0be075dd0c4421cde596abcece2c0675e4e", size = 224267, upload-time = "2026-07-30T16:01:54.284Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c9/ef/7bbf56c4a79c16dda93aa0354287b3a62cbe9345585b8a5984dc7cacee1b/langchain_nimble-4.0.0-py3-none-any.whl", hash = "sha256:d7cbe67c2c53f824b9c224f0f677659875ab2132cfae1c65eb1972b640b97800", size = 35225, upload-time = "2026-07-30T16:01:53.103Z" },
+]
+
+[[package]]
 name = "langchain-openai"
 version = "1.6.7"
 source = { registry = "https://pypi.org/simple" }
@@ -973,6 +986,7 @@ dependencies = [
     { name = "langchain" },
     { name = "langchain-core" },
     { name = "langchain-groq" },
+    { name = "langchain-nimble" },
     { name = "langchain-openai" },
     { name = "langgraph" },
     { name = "pydantic" },
@@ -988,6 +1002,7 @@ requires-dist = [
     { name = "langchain", specifier = ">=1.4.3" },
     { name = "langchain-core", specifier = ">=1.6.6" },
     { name = "langchain-groq", specifier = ">=1.1.3" },
+    { name = "langchain-nimble", specifier = ">=4.0.0" },
     { name = "langchain-openai", specifier = ">=1.6.7" },
     { name = "langgraph", specifier = ">=1.2.12" },
     { name = "pydantic", specifier = ">=2.13.5" },
@@ -1130,6 +1145,23 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/35/68/5351e34623d253423240ea7de3f8fc74fa8ab14b1ab3c0ec4ac8997413c9/narwhals-2.26.0.tar.gz", hash = "sha256:6b9cadca82f375c7e4cf584fdc86ca25da54827307a9c58f94547ee6104b82dd", size = 686970, upload-time = "2026-09-08T13:32:08.964Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/40/b5/1b84b2c784db76d69442334bc8b8748c840f13ca53be086f4f250ad4a0bc/narwhals-2.26.0-py3-none-any.whl", hash = "sha256:29326d74f107c347fd1009bd58e38d9f7c7c5b51e6de97bc93dbc325d9038b54", size = 474034, upload-time = "2026-09-08T13:32:07.159Z" },
+]
+
+[[package]]
+name = "nimble-python"
+version = "1.6.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "anyio" },
+    { name = "distro" },
+    { name = "httpx" },
+    { name = "pydantic" },
+    { name = "sniffio" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c4/91/988c3173670bb1f1682ba497f5aeecf58ebfd9072253b3ef3f126d46e77f/nimble_python-1.6.0.tar.gz", hash = "sha256:f746b55244034e2ec427ed04c8fe0a5ff8f05d78e4a0e94ffa6870493b90734f", size = 325482, upload-time = "2026-09-07T13:54:48.917Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/af/2d/e95228afc8b64bfa0a5327978a44ae9d57b16f633caef16b7f7aa49a3260/nimble_python-1.6.0-py3-none-any.whl", hash = "sha256:b0f0700232e19d45e59dd24fd748c5b0f9bd796520aa878e3a2ef2c7ef82a2d1", size = 265483, upload-time = "2026-09-07T13:54:49.907Z" },
 ]
 
 [[package]]
