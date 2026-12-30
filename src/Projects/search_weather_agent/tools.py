@@ -1,12 +1,8 @@
-from re import search
-
 from langchain_nimble import NimbleSearchTool
 from langchain.tools import tool
 
 search_tool = NimbleSearchTool(
-    k = 5, # type: ignore
-    deep_search = True, # type: ignore
-    parsing_type = "markdown" # type: ignore
+    output_format="markdown",
 )
 
 @tool
@@ -20,7 +16,13 @@ def google_search(query: str) -> str:
     Returns:
         str: The search results in markdown format.
     """
-    return search_tool.invoke(query)
+    return search_tool.invoke(
+        {
+            "query": query,
+            "max_results": 5,
+            "search_depth": "deep",
+        }
+    )
 
 
 @tool
