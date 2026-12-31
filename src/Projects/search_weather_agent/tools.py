@@ -1,41 +1,37 @@
-from langchain_nimble import NimbleSearchTool
 from langchain.tools import tool
+from langchain_nimble import NimbleSearchTool
 
-search_tool = NimbleSearchTool(
-    output_format="markdown",
-)
+search_tool = NimbleSearchTool(output_format="markdown")
+
 
 @tool
-def google_search(query: str) -> str:
-    """
-    Perform a Google search using the NimbleSearchTool.
+def web_search(query: str) -> str:
+    """Search the web and return the top results as markdown.
 
     Args:
-        query (str): The search query.
+        query: The search query.
 
     Returns:
-        str: The search results in markdown format.
+        The search results in markdown, or an error message.
     """
-    return search_tool.invoke(
-        {
-            "query": query,
-            "max_results": 5,
-            "search_depth": "deep",
-        }
-    )
+    try:
+        return search_tool.invoke({"query": query, "max_results": 5})
+    except Exception as e:
+        return f"Web search failed: {e}"
 
 
 @tool
 def weather_tool(location: str) -> str:
-    """
-    Get the weather information for a given location.
+    """Get the current weather for a location.
 
     Args:
-        location (str): The location to get the weather for.
+        location: The city or place to check.
 
     Returns:
-        str: The weather information for the given location.
+        A weather summary for the location.
     """
-    return f"Weather information for {location}: 30°C, sunny"  # Replace with actual weather data retrieval logic
+    # Placeholder: replace with a real weather API call.
+    return f"Weather for {location}: 30°C, sunny (mock data)"
 
-ALL_TOOLS = [google_search, weather_tool]
+
+ALL_TOOLS = [web_search, weather_tool]
