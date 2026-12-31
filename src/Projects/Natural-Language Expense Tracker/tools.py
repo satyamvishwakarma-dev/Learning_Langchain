@@ -26,3 +26,4 @@ def get_expenses() -> str:
     # Here you would add the logic to retrieve expenses from a database or file
     return "List of all expenses."
 
+
