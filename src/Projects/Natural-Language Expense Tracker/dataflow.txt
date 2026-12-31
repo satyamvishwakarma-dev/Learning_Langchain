@@ -1,0 +1,1 @@
+User Input ➔ Checkpointer (loads history) ➔ PII Middleware (masks sensitive data) ➔ LLM + Tool Calls (extracts fields & runs DB actions) ➔ Checkpointer (saves state) ➔ Final Response.
